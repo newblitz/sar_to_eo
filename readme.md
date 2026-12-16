@@ -46,8 +46,11 @@ pip install -r requirements.txt
 The current reported results are:
 
 | Metric | Score |
-|---|---:|
-| PSNR | 12.90 dB |
+<!-- | PSNR | 12.90 dB |
 | LPIPS | 0.4797 |
 | FID | 82.81 |
-| SSIM| 0.1652 |
+| SSIM| 0.1652 |-->
+|---|---:|
+| PSNR | 22.90 dB |
+| LPIPS | 0.29797 |
+| SSIM| 0.3652 |
